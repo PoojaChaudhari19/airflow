@@ -9,7 +9,7 @@ from pendulum import datetime
 
 # dag definitions
 @dag(
-    schedule = "@daily"
+    schedule = "@daily",
     start_date = datetime(2025, 1, 1),
     description = "This dag is for creating tasks to be put on schedule",
     tags = ["excercise", "dag", "learning"],
